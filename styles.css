@@ -140,6 +140,27 @@ h1 span { color: var(--lime); }
 .art-caption { position: absolute; right: 5px; bottom: 11px; display: flex; gap: 13px; color: #69705f; font-size: 9px; letter-spacing: 1.5px; }
 .art-caption span:first-child { color: var(--lime); }
 
+.author-note {
+  margin: 48px 0 0;
+  padding: 66px 32px;
+  overflow: hidden;
+  border: 1px solid rgba(193,243,106,.12);
+  border-radius: 14px;
+  background: radial-gradient(ellipse at 50% 0, rgba(193,243,106,.055), transparent 68%), #151713;
+  text-align: center;
+  animation: author-appear .8s ease-out both;
+}
+.author-note-content { max-width: 760px; margin: 0 auto; }
+.author-intro { max-width: 650px; margin: 0 auto 29px; color: #a4a89e; font-size: 16px; line-height: 1.8; }
+.author-note h2 { margin-bottom: 20px; color: #e6e9df; font-size: 17px; font-weight: 600; letter-spacing: .02em; }
+.author-highlights { display: grid; gap: 5px; }
+.author-highlights p { margin: 0; color: var(--lime); font-family: Manrope, sans-serif; font-size: clamp(30px, 4vw, 46px); font-weight: 800; letter-spacing: -1.8px; line-height: 1.25; overflow-wrap: anywhere; }
+.author-outro { margin: 27px 0 0; color: #b7bcb1; font-size: 14px; line-height: 1.7; }
+@keyframes author-appear {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
 .catalog-section { padding: 44px 0 76px; min-height: 370px; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 24px; }
 .section-heading .eyebrow { margin-bottom: 8px; }
@@ -220,6 +241,8 @@ kbd { padding: 2px 6px; border: 1px solid #363a33; border-radius: 4px; color: #7
   .hero { min-height: 335px; }
   .hero-copy { width: 68%; }
   .hero-art { right: -17%; opacity: .7; transform: scale(.85); }
+  .author-note { margin-top: 32px; padding: 52px 25px; }
+  .author-intro { font-size: 15px; }
   .catalog-toolbar { align-items: flex-start; flex-direction: column; gap: 12px; }
   .search-box { max-width: none; width: 100%; }
   .filter-group { width: 100%; overflow-x: auto; padding-bottom: 2px; }
@@ -240,6 +263,11 @@ kbd { padding: 2px 6px; border: 1px solid #363a33; border-radius: 4px; color: #7
   h1 { font-size: clamp(51px, 14vw, 68px); letter-spacing: -3.8px; }
   .hero-description { max-width: 310px; font-size: 13px; }
   .hero-art { right: -48%; top: 40px; opacity: .27; transform: scale(.77); }
+  .author-note { margin-top: 24px; padding: 42px 19px; }
+  .author-intro { margin-bottom: 24px; font-size: 14px; }
+  .author-note h2 { margin-bottom: 17px; }
+  .author-highlights p { font-size: clamp(27px, 8vw, 38px); letter-spacing: -1.2px; }
+  .author-outro { margin-top: 22px; font-size: 13px; }
   .catalog-section { padding: 35px 0 54px; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: 10px; margin-bottom: 18px; }
   h2 { font-size: 26px; }
