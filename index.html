@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10120f">
+    <meta name="description" content="GitKhar — особистий каталог гітарних пісень, акордів, ритмів і нотаток.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="GitKhar — твоя музика, твій ритм">
+    <meta property="og:description" content="Зберігай акорди, нотатки й прогрес вивчення пісень в одному місці.">
+    <meta property="og:url" content="https://timtimutimtim-create.github.io/GitKhar.Domen/">
+    <link rel="canonical" href="https://timtimutimtim-create.github.io/GitKhar.Domen/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="sitemap" type="application/xml" href="sitemap.xml">
+    <link rel="stylesheet" href="styles.css">
+    <title>GitKhar — твоя музика, твій ритм</title>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="GitKhar — на головну">
+          <span class="brand-mark" aria-hidden="true">G<span>♪</span></span>
+          <span>GitKhar<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="topbar-actions" aria-label="Дії з каталогом">
+          <button class="button button-quiet" id="import-button" type="button">Імпорт</button>
+          <button class="button button-quiet" id="export-button" type="button">Експорт</button>
+          <input id="import-input" type="file" accept="application/json,.json" hidden>
+          <button class="button button-primary" id="add-song-button" type="button">
+            <span aria-hidden="true">＋</span> Додати пісню
+          </button>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="status-pulse"></span> ТВОЯ ОСОБИСТА МУЗИЧНА ПОЛИЦЯ</p>
+            <h1 id="hero-title">Твоя музика.<br><span>Твій ритм.</span></h1>
+            <p class="hero-description">Збирай улюблені пісні, зберігай акорди й відстежуй свій прогрес — усе в одному місці.</p>
+            <a class="hero-link" href="#catalog">До каталогу <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="sound-ring ring-one"></div>
+            <div class="sound-ring ring-two"></div>
+            <div class="sound-ring ring-three"></div>
+            <span class="hero-guitar">♩</span>
+            <span class="hero-note note-one">♪</span>
+            <span class="hero-note note-two">♫</span>
+            <div class="art-caption"><span>01</span><span>PLAY YOUR WAY</span></div>
+          </div>
+        </section>
+
+        <section class="catalog-section" id="catalog" aria-labelledby="catalog-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">ТВОЯ КОЛЕКЦІЯ</p>
+              <h2 id="catalog-title">Пісні <span class="song-count" id="song-count">0</span></h2>
+            </div>
+            <p class="privacy-note"><span aria-hidden="true">◉</span> Приватно зберігається на цьому пристрої</p>
+          </div>
+
+          <div class="catalog-toolbar">
+            <label class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <span class="visually-hidden">Пошук за назвою чи виконавцем</span>
+              <input id="search-input" type="search" placeholder="Знайти пісню або виконавця..." autocomplete="off">
+              <kbd>/</kbd>
+            </label>
+            <div class="filter-group" role="group" aria-label="Фільтр пісень">
+              <button class="filter-button is-active" data-filter="all" type="button">Усі</button>
+              <button class="filter-button" data-filter="Хочу вивчити" type="button">Хочу вивчити</button>
+              <button class="filter-button" data-filter="Вчу" type="button">Вчу</button>
+              <button class="filter-button" data-filter="Вже вмію" type="button">Вже вмію</button>
+              <button class="filter-button favorites-filter" data-filter="favorites" type="button" aria-label="Лише улюблені">♡</button>
+            </div>
+          </div>
+
+          <div class="song-grid" id="song-grid" aria-live="polite"></div>
+          <div class="empty-state" id="empty-state" hidden>
+            <span class="empty-icon" aria-hidden="true">♫</span>
+            <h3 id="empty-title">Тут поки тихо</h3>
+            <p id="empty-description">Додай першу пісню й почни збирати свою колекцію.</p>
+            <button class="button button-primary" id="empty-add-button" type="button">＋ Додати пісню</button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <a class="brand footer-brand" href="./"><span class="brand-mark" aria-hidden="true">G<span>♪</span></span><span>GitKhar<span class="brand-dot">.</span></span></a>
+        <p>Твоя музика належить тобі. Збережена локально, не завантажується на сервер.</p>
+        <span class="footer-year">Зроблено з ♪</span>
+      </footer>
+    </div>
+
+    <dialog class="song-dialog" id="song-dialog" aria-labelledby="dialog-title">
+      <form id="song-form">
+        <div class="dialog-heading">
+          <div>
+            <p class="eyebrow">ТВОЯ МУЗИЧНА ПОЛИЦЯ</p>
+            <h2 id="dialog-title">Нова пісня</h2>
+          </div>
+          <button class="icon-button dialog-close" type="button" aria-label="Закрити">×</button>
+        </div>
+        <input id="song-id" type="hidden">
+        <div class="form-grid">
+          <label class="field">
+            <span>Назва пісні <b>*</b></span>
+            <input id="song-title" name="title" required maxlength="120" placeholder="Наприклад, Як ніколи">
+          </label>
+          <label class="field">
+            <span>Виконавець <b>*</b></span>
+            <input id="song-artist" name="artist" required maxlength="120" placeholder="Назва гурту або ім'я">
+          </label>
+          <label class="field field-full">
+            <span>Акорди</span>
+            <textarea id="song-chords" name="chords" rows="2" maxlength="4000" placeholder="Наприклад: Am · F · C · G"></textarea>
+          </label>
+          <label class="field field-full">
+            <span>Бій / ритмічний малюнок</span>
+            <input id="song-strumming" name="strumming" maxlength="500" placeholder="Наприклад: ↓ ↓↑ ↑↓↑">
+          </label>
+          <label class="field field-full">
+            <span>Посилання на розбір / урок YouTube</span>
+            <input id="song-tutorial" name="tutorial" type="url" maxlength="500" placeholder="https://youtu.be/...">
+          </label>
+          <label class="field field-full">
+            <span>Твоє відео виконання <small>Зберігається лише в цьому браузері</small></span>
+            <input id="song-performance" name="performance" type="url" maxlength="500" placeholder="Посилання на твоє відео">
+          </label>
+          <label class="field field-full">
+            <span>Посилання на текст / джерело</span>
+            <input id="song-lyrics" name="lyrics" type="url" maxlength="500" placeholder="https://...">
+          </label>
+          <label class="field field-full">
+            <span>Особисті нотатки</span>
+            <textarea id="song-notes" name="notes" rows="3" maxlength="4000" placeholder="Каподастр, складні місця, власні підказки..."></textarea>
+          </label>
+          <label class="field">
+            <span>Мій прогрес</span>
+            <select id="song-status" name="status">
+              <option>Хочу вивчити</option>
+              <option>Вчу</option>
+              <option>Вже вмію</option>
+            </select>
+          </label>
+          <label class="favorite-toggle">
+            <input id="song-favorite" name="favorite" type="checkbox">
+            <span aria-hidden="true">♡</span> Додати в улюблені
+          </label>
+        </div>
+        <div class="dialog-actions">
+          <button class="button button-quiet" id="cancel-button" type="button">Скасувати</button>
+          <button class="button button-primary" type="submit">Зберегти пісню</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

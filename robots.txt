@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://timtimutimtim-create.github.io/GitKhar.Domen/sitemap.xml
