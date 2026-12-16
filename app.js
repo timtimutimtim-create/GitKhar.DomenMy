@@ -14,6 +14,503 @@ const starterSong = {
   favorite: false
 };
 
+const starterCatalog = [starterSong, ...[
+  {
+    "id": "collection-20261216-1",
+    "artist": "Макс Корж",
+    "title": "Где я?",
+    "lyrics": "https://mychords.net/ru/maks_korj/60969-maks-korzh-gde-ya.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-2",
+    "artist": "Макс Корж",
+    "title": "Жить в кайф",
+    "lyrics": "https://mychords.net/ru/maks_korj/64692-maks-korzh-zhit-v-kajf.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-3",
+    "artist": "Макс Корж",
+    "title": "Зелёный чемодан",
+    "lyrics": "https://mychords.net/ru/maks_korj/65383-maks-korzh-zelenyj-chemodan.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-4",
+    "artist": "Макс Корж",
+    "title": "Мой друг",
+    "lyrics": "https://mychords.net/ru/maks_korj/87627-maks-korzh-maks-korzh-moj-drug.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-5",
+    "artist": "Макс Корж",
+    "title": "Мотылёк",
+    "lyrics": "https://mychords.net/ru/maks_korj/62753-maks-korzh-motylek.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-6",
+    "artist": "Макс Корж",
+    "title": "Моя девочка не верит мне",
+    "lyrics": "https://mychords.net/uk/maks_korj/224616-maks-korzh-moya-devochka-ne-verit-mne.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-7",
+    "artist": "Макс Корж",
+    "title": "Настоящий",
+    "lyrics": "https://mychords.net/ru/maks_korj/87733-maks-korzh-nastoyashhij.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-8",
+    "artist": "Макс Корж",
+    "title": "Нет никаких правил!",
+    "lyrics": "https://mychords.net/ru/maks_korj/65394-maks-korzh-net-nikakix-pravil.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-9",
+    "artist": "Макс Корж",
+    "title": "Пламенный свет",
+    "lyrics": "https://mychords.net/ru/maks_korj/70063-maks-korzh-plamennyj-svet.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-10",
+    "artist": "Макс Корж",
+    "title": "Пьяный дождь",
+    "lyrics": "https://mychords.net/ru/maks_korj/97509-maks-korzh-pyanyj-dozhd.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-11",
+    "artist": "Макс Корж",
+    "title": "Слово пацана",
+    "lyrics": "https://mychords.net/ru/maks_korj/78626-maks-korzh-slovo-pacana.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-12",
+    "artist": "Макс Корж",
+    "title": "Стань же моей рукой",
+    "lyrics": "https://mychords.net/ru/maks_korj/63743-maks-korzh-stan-zhe-moej-rukoj.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-13",
+    "artist": "Макс Корж",
+    "title": "Летай со мной в темноте",
+    "lyrics": "https://mychords.net/ru/maks_korj/61356-maks-korzh-letaj-so-mnoj-v-temnote.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-14",
+    "artist": "Rotary",
+    "title": "Na jednej z dzikich plaż",
+    "lyrics": "https://spiewnik.wywrota.pl/rotary/na-jednej-z-dzikich-plaz",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-15",
+    "artist": "Gladiator",
+    "title": "Hlavu maj hore",
+    "lyrics": "https://keksvistextpisneaakordyna.yousongs.cz/pisen/14520-Gladiator-Hlavu-maj-hore.aspx",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-16",
+    "artist": "FM",
+    "title": "Сепаратюга",
+    "lyrics": "https://chordify.net/fr/chords/fm-foundation-mario",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-17",
+    "artist": "MORGENSHTERN",
+    "title": "Цветок",
+    "lyrics": "https://mychords.net/uk/morgenshtern/223355-morgenshtern-tsvetok.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-18",
+    "artist": "Voloshyn",
+    "title": "Ріка",
+    "lyrics": "https://mychords.net/uk/voloshyn/255279-voloshyn-rika.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-19",
+    "artist": "Жадан і Собаки",
+    "title": "Ріка",
+    "lyrics": "https://mychords.net/uk/adan-i-sobaki/185123-adan-i-sobaki-rika.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-20",
+    "artist": "Скрябін",
+    "title": "Говорили і курили",
+    "lyrics": "https://mychords.net/uk/skriabin/69528-skryabin-govorili-i-kurili.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-21",
+    "artist": "Скрябін",
+    "title": "Добряк",
+    "lyrics": "https://mychords.net/uk/skriabin/73648-skryabin-dobryak.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-22",
+    "artist": "Скрябін",
+    "title": "Місця щасливих людей",
+    "lyrics": "https://mychords.net/uk/skriabin/63236-skryabin-a-pamyatayesh-miscya-shhaslivix-lyudej.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-23",
+    "artist": "Zoloto",
+    "title": "Непроизошло (А подо мной земля крутится)",
+    "lyrics": "https://mychords.net/ru/zoloto/193467-zoloto-neproizoshlo-original.html",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-24",
+    "artist": "Ліна Костенко",
+    "title": "Збірка пісень",
+    "lyrics": "https://pisni.club/persons/lina-kostenko/",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-25",
+    "artist": "KALUSH",
+    "title": "Усі пісні з акордами",
+    "lyrics": "https://mychords.net/uk/kalush/",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-26",
+    "artist": "Виконавець уточнюється",
+    "title": "Я мечту свою искал",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-27",
+    "artist": "Виконавець уточнюється",
+    "title": "8 колір",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-28",
+    "artist": "Виконавець уточнюється",
+    "title": "Танцы",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-29",
+    "artist": "5’nizza",
+    "title": "Я солдат",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-30",
+    "artist": "Чайф",
+    "title": "Никто не услышит (Ой-йо)",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-31",
+    "artist": "Би-2",
+    "title": "Компромисс",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-32",
+    "artist": "Виконавець уточнюється",
+    "title": "Луч солнца золотого",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-33",
+    "artist": "Виконавець уточнюється",
+    "title": "Мелодія доща",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-34",
+    "artist": "Виконавець уточнюється",
+    "title": "Дешёвые драмы",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-35",
+    "artist": "Скрябін",
+    "title": "Спи собі сама",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-36",
+    "artist": "Виконавець уточнюється",
+    "title": "Бутилку кефіра",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-37",
+    "artist": "Bob Dylan",
+    "title": "Knockin’ on Heaven’s Door",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  },
+  {
+    "id": "collection-20261216-38",
+    "artist": "Green Day",
+    "title": "Basket Case",
+    "lyrics": "",
+    "chords": "",
+    "strumming": "",
+    "tutorial": "",
+    "performance": "",
+    "notes": "",
+    "status": "Хочу вивчити",
+    "favorite": false
+  }
+]];
+const MIGRATION_KEY = 'gitkhar.catalog.seed.20261216';
 const grid = document.querySelector('#song-grid');
 const emptyState = document.querySelector('#empty-state');
 const dialog = document.querySelector('#song-dialog');
@@ -40,16 +537,31 @@ function isValidSong(song) {
 function readCatalog() {
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored === null) return [starterSong];
+    if (stored === null) {
+const initial = starterCatalog.map(song => ({...song}));
+localStorage.setItem(STORAGE_KEY, JSON.stringify(initial));
+localStorage.setItem(MIGRATION_KEY, '1');
+return initial;
+}
     const songs = JSON.parse(stored);
     if (!Array.isArray(songs) || !songs.every(isValidSong)) {
       throw new Error('Файл каталогу має неправильний формат.');
     }
-    return songs;
-  } catch (error) {
+    if (!localStorage.getItem(MIGRATION_KEY)) {
+const key = song => (song.artist + '|' + song.title).trim().toLocaleLowerCase('uk');
+const existing = new Set(songs.map(key));
+const ids = new Set(songs.map(song => song.id));
+for (const seed of starterCatalog) {
+if (!ids.has(seed.id) && !existing.has(key(seed))) songs.push({...seed});
+}
+localStorage.setItem(STORAGE_KEY, JSON.stringify(songs));
+localStorage.setItem(MIGRATION_KEY, '1');
+}
+return songs;
+} catch (error) {
     console.error('Не вдалося прочитати каталог GitKhar:', error);
-    showToast('Не вдалося прочитати каталог із цього браузера. Початкову пісню показано тимчасово.', true);
-    return [starterSong];
+    showToast('Не вдалося прочитати каталог із цього браузера. Початковий каталог показано тимчасово.', true);
+    return starterCatalog.map(song => ({...song}));
   }
 }
 
@@ -138,7 +650,8 @@ function createSongCard(song) {
   const links = makeElement('div', 'card-links');
   addLink(links, 'Урок', song.tutorial, '▶');
   addLink(links, 'Моє виконання', song.performance, '↗');
-  addLink(links, 'Текст / джерело', song.lyrics, '↗');
+  addLink(links, 'Акорди / джерело', song.lyrics, '↗');
+if (!song.lyrics && !song.chords.trim()) addLink(links, 'Знайти акорди', 'https://www.google.com/search?q=' + encodeURIComponent((song.artist === 'Виконавець уточнюється' ? '' : song.artist + ' ') + song.title + ' акорди chords'), '⌕');
   const note = makeElement('p', 'card-note', song.notes);
   note.hidden = !song.notes.trim();
 
